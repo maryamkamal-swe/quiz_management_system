@@ -1,0 +1,22 @@
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\bin\Debug\Quiz System.exe.config
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\bin\Debug\Quiz System.exe
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\bin\Debug\Quiz System.pdb
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\obj\Debug\Quiz System.csproj.AssemblyReference.cache
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\obj\Debug\Quiz_System.Form1.resources
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\obj\Debug\Quiz_System.Properties.Resources.resources
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\obj\Debug\Quiz System.csproj.GenerateResource.cache
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\obj\Debug\Quiz System.csproj.CoreCompileInputs.cache
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\obj\Debug\Quiz System.exe
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\obj\Debug\Quiz System.pdb
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\bin\Debug\Guna.UI.dll
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\obj\Debug\Quiz System.csproj.CopyComplete
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\obj\Debug\Quiz_System.TeacherForm.resources
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\bin\Debug\Guna.UI2.dll
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\obj\Debug\Quiz_System.TeacherUc.UC_AddQuestion.resources
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\obj\Debug\Quiz_System.TeacherUc.UC_Update.resources
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\obj\Debug\Quiz_System.TeacherUc.UC_Delete.resources
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\obj\Debug\Quiz_System.TeacherUc.UC_Result.resources
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\obj\Debug\Quiz_System.Student.UC_taketest.resources
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\obj\Debug\Quiz_System.StudentForm.resources
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\obj\Debug\Quiz_System.StudentR.UC_ViewResult.resources
+C:\Users\HAMMAD AHMED\Desktop\DBMS Project\Quiz System\Quiz System\obj\Debug\Quiz_System.Register.resources
